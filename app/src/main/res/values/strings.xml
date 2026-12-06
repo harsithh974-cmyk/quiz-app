@@ -1,0 +1,42 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="app_name">QuizMaster</string>
+    <string name="app_full_title">QuizMaster – Interactive Quiz Application</string>
+    <string name="welcome_tagline">Challenge your mind across 5 rich domains with timed 10-question rounds, streaks, badges, and smart answer reviews.</string>
+    <string name="enter_name_hint">Enter your player name</string>
+    <string name="default_player_name">Challenger</string>
+    <string name="get_started">Launch QuizMaster</string>
+    <string name="continue_as">Continue to Dashboard</string>
+
+    <string name="dashboard_quick_play">Quick 10-Question Blitz</string>
+    <string name="dashboard_choose_category">Choose Category &amp; Difficulty</string>
+    <string name="tab_overview">Overview</string>
+    <string name="tab_history">History</string>
+    <string name="tab_leaderboard">Leaderboard</string>
+    <string name="tab_badges">Badges</string>
+
+    <string name="category_screen_title">Select Category</string>
+    <string name="difficulty_section_title">Difficulty Level</string>
+    <string name="start_quiz_cta">Start 10-Question Quiz</string>
+
+    <string name="next_question">Next Question</string>
+    <string name="finish_quiz">View Results</string>
+    <string name="time_up_title">Time\'s Up!</string>
+    <string name="correct_title">Spot On!</string>
+    <string name="incorrect_title">Not Quite!</string>
+
+    <string name="results_title">Quiz Complete!</string>
+    <string name="review_incorrect">Review Incorrect Answers</string>
+    <string name="review_all">Review All 10 Answers</string>
+    <string name="play_again">Play Again</string>
+    <string name="back_dashboard">Back to Dashboard</string>
+
+    <string name="review_screen_title">Answer Review</string>
+    <string name="filter_incorrect">Incorrect</string>
+    <string name="filter_all">All</string>
+    <string name="filter_correct">Correct</string>
+
+    <string name="settings_title">Settings</string>
+    <string name="save_settings">Save Preferences</string>
+    <string name="reset_data">Reset History &amp; Stats</string>
+</resources>

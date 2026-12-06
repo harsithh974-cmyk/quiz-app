@@ -1,0 +1,64 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Core Purple, Indigo & Electric Blue Palette -->
+    <color name="bg_midnight">#0F0E2E</color>
+    <color name="bg_deep_indigo">#1A1747</color>
+    <color name="bg_indigo_end">#1E1B5E</color>
+    <color name="surface_card">#252259</color>
+    <color name="surface_card_elevated">#2E2A6E</color>
+    <color name="surface_stroke">#4338CA</color>
+    <color name="surface_stroke_subtle">#3730A3</color>
+
+    <color name="purple_primary">#7C3AED</color>
+    <color name="purple_bright">#9333EA</color>
+    <color name="purple_soft">#A78BFA</color>
+    <color name="purple_dark">#5B21B6</color>
+
+    <color name="indigo_primary">#4F46E5</color>
+    <color name="indigo_bright">#6366F1</color>
+    <color name="indigo_dark">#312E81</color>
+
+    <color name="electric_blue">#2563EB</color>
+    <color name="electric_blue_bright">#3B82F6</color>
+    <color name="electric_cyan">#06B6D4</color>
+    <color name="electric_sky">#38BDF8</color>
+
+    <!-- Category Card Colors -->
+    <color name="cat_mixed_start">#7C3AED</color>
+    <color name="cat_mixed_end">#2563EB</color>
+    <color name="cat_science_start">#2563EB</color>
+    <color name="cat_science_end">#06B6D4</color>
+    <color name="cat_history_start">#6D28D9</color>
+    <color name="cat_history_end">#EC4899</color>
+    <color name="cat_tech_start">#4F46E5</color>
+    <color name="cat_tech_end">#0EA5E9</color>
+    <color name="cat_math_start">#7E22CE</color>
+    <color name="cat_math_end">#4338CA</color>
+    <color name="cat_arts_start">#9333EA</color>
+    <color name="cat_arts_end">#3B82F6</color>
+
+    <!-- Answer & Feedback States -->
+    <color name="correct_green">#10B981</color>
+    <color name="correct_green_bg">#113C38</color>
+    <color name="correct_green_bright">#34D399</color>
+
+    <color name="incorrect_red">#EF4444</color>
+    <color name="incorrect_red_bg">#421C2C</color>
+    <color name="incorrect_red_bright">#F87171</color>
+
+    <color name="amber_gold">#F59E0B</color>
+    <color name="amber_bright">#FBBF24</color>
+    <color name="amber_bg">#3D2D19</color>
+
+    <!-- Typography -->
+    <color name="text_primary">#FFFFFF</color>
+    <color name="text_secondary">#CBD5E1</color>
+    <color name="text_muted">#94A3B8</color>
+    <color name="text_badge_dark">#0F172A</color>
+
+    <!-- Progress & Divider -->
+    <color name="progress_track">#312E81</color>
+    <color name="divider_indigo">#38337A</color>
+    <color name="white">#FFFFFF</color>
+    <color name="transparent">#00000000</color>
+</resources>
